@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>سياسة الخصوصية — تطبيق تفسير الأحلام</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; }
+      :root {
+        --bg: #faf6ec;
+        --surface: #ffffff;
+        --ink: #1d2a2e;
+        --ink-soft: #43545a;
+        --teal: #0b5563;
+        --teal-deep: #083f4c;
+        --gold: #b98a1e;
+        --gold-soft: #e9d9ae;
+        --line: #ddd2b8;
+        --ok-bg: #e7f2ec;
+        --ok-ink: #14532d;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0c1d21;
+          --surface: #12272c;
+          --ink: #eef3ee;
+          --ink-soft: #b9c8c4;
+          --teal: #57b7c4;
+          --teal-deep: #0a2e36;
+          --gold: #d9ab3c;
+          --gold-soft: #4a3d1c;
+          --line: #2c454c;
+          --ok-bg: #173a2a;
+          --ok-ink: #a7dcbb;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+        line-height: 1.9;
+        font-size: 1.02rem;
+      }
+      .wrap { max-width: 880px; margin: 0 auto; padding: 0 1.1rem 4rem; }
+
+      /* ---------- Header ---------- */
+      header.hero {
+        background: var(--teal-deep);
+        color: #f5efdd;
+        padding: 2.2rem 1.1rem 1.8rem;
+        margin-bottom: 1.6rem;
+      }
+      .hero-in { max-width: 880px; margin: 0 auto; }
+      .hero h1 { margin: 0 0 .25rem; font-family: "Amiri", serif; font-size: 1.9rem; line-height: 1.5; color: #f3d98b; }
+      .hero p { margin: 0; color: #d8e4e0; font-size: 1rem; }
+      .hero .meta { margin-top: .5rem; font-size: .88rem; color: #a9c4bd; display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+      .hero .meta b { color: #f3d98b; font-weight: 700; }
+      @media (max-width: 520px) {
+        .hero h1 { font-size: 1.55rem; }
+      }
+
+      /* ---------- Sections ---------- */
+      section.card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        padding: 1.5rem 1.6rem; margin-bottom: 1.4rem;
+      }
+      section.card h2 {
+        margin: 0 0 .9rem; font-size: 1.35rem; color: var(--teal);
+        border-bottom: 2px solid var(--gold-soft); padding-bottom: .45rem;
+      }
+      section.card h3 { margin: 1.2rem 0 .4rem; font-size: 1.08rem; color: var(--ink); }
+      section.card p { margin: .45rem 0; color: var(--ink-soft); }
+      section.card p strong, section.card li strong { color: var(--ink); }
+      section.card ul { margin: .4rem 0; padding-inline-start: 1.3rem; color: var(--ink-soft); }
+      section.card li { margin: .3rem 0; }
+      a { color: var(--teal); }
+      a:hover { color: var(--gold); }
+      .ltr { direction: ltr; unicode-bidi: embed; }
+      code.pkg { direction: ltr; unicode-bidi: embed; font-family: ui-monospace, Consolas, monospace; font-size: .92em; background: var(--bg); padding: .05rem .45rem; border-radius: 6px; }
+
+      .callout {
+        background: var(--ok-bg); color: var(--ok-ink); border-radius: 10px;
+        padding: .9rem 1.1rem; margin: 1rem 0; font-weight: 500;
+      }
+      .callout p { color: var(--ok-ink); margin: .2rem 0; }
+
+      .en { direction: ltr; text-align: left; }
+      .en h2 { text-align: left; }
+      .en p, .en li { color: var(--ink-soft); }
+
+      footer { text-align: center; color: var(--ink-soft); font-size: .9rem; padding: 1rem 0 0; }
+      footer .brand { font-family: "Amiri", serif; font-size: 1.1rem; color: var(--gold); }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-in">
+        <h1>سياسة الخصوصية — تطبيق «تفسير الأحلام»</h1>
+        <p>تفسير الأحلام - معاني الأحلام · Learn Over</p>
+        <div class="meta">
+          <span>حزمة التطبيق: <b class="ltr">com.learnover.dreams</b></span>
+          <span>آخر تحديث: <b>23 نوفمبر 2026</b></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <!-- ================= Privacy Policy (Arabic) ================= -->
+      <section class="card" id="policy">
+        <h2>سياسة الخصوصية</h2>
+        <p>توضّح هذه السياسة كيفية تعامل تطبيق <strong>«تفسير الأحلام - معاني الأحلام»</strong> (حزمة التطبيق: <code class="pkg">com.learnover.dreams</code>)، المطوَّر بواسطة <strong>Learn Over</strong>، مع بيانات مستخدميه. باستخدامك التطبيق فأنت توافق على ما ورد في هذه السياسة.</p>
+
+        <div class="callout">
+          <p><strong>باختصار:</strong> التطبيق لا يطلب منك إنشاء حساب أو تسجيل دخول، ولا يجمع اسمك أو بريدك الإلكتروني أو أي بيانات شخصية مباشرة. كل ما تفعله داخل التطبيق يبقى على جهازك فقط، والبيانات الوحيدة التي تغادر جهازك هي بيانات الإعلانات التي تجمعها خدمة Google AdMob كما هو موضّح أدناه.</p>
+        </div>
+
+        <h3>1. لا حسابات ولا تسجيل دخول</h3>
+        <p>يعمل التطبيق بالكامل دون أي حساب: لا نطلب منك التسجيل، ولا إدخال اسم أو بريد إلكتروني أو رقم هاتف، ولا توجد أي خوادم خاصة بنا تُخزَّن عليها بيانات المستخدمين.</p>
+
+        <h3>2. البيانات التي تُحفظ على جهازك فقط</h3>
+        <p>لتحسين تجربتك، يحفظ التطبيق البيانات التالية <strong>محلياً على جهازك فقط</strong>، ولا تُرفع إلى أي خادم ولا تصل إلينا بأي شكل:</p>
+        <ul>
+          <li><strong>التفسيرات المفضلة</strong> التي تحفظها للرجوع إليها.</li>
+          <li><strong>سجل البحث والتصفح:</strong> الكلمات التي بحثت عنها والأحلام التي شاهدت تفسيرها.</li>
+          <li><strong>الأحلام التي تكتبها بنفسك</strong> في قسم «اكتب حلمك» والتفسيرات الناتجة عنها.</li>
+        </ul>
+        <p>تبقى هذه البيانات تحت سيطرتك الكاملة: يمكنك حذفها في أي وقت من داخل التطبيق، أو بحذف بيانات التطبيق من إعدادات جهازك، أو بإلغاء تثبيت التطبيق نهائياً.</p>
+
+        <h3>3. حفظ البيانات على جهازك فقط</h3>
+        <p>السجل والمفضلة والأحلام المكتوبة محفوظة على جهازك فقط، ولا توجد أي وسيلة لنقلها أو استرجاعها — فإذا حذفت التطبيق أو غيّرت جهازك ضاعت هذه البيانات نهائياً ولا يمكن استعادتها.</p>
+
+        <h3>4. الإعلانات — Google AdMob</h3>
+        <p>يعرض التطبيق إعلانات عبر خدمة <strong>Google AdMob</strong> التابعة لشركة Google. وقد تجمع Google عبر هذه الخدمة بيانات تشمل:</p>
+        <ul>
+          <li><strong>معرّف الإعلانات</strong> (Advertising ID) الخاص بجهازك.</li>
+          <li><strong>معلومات الجهاز:</strong> مثل طراز الجهاز ونظام التشغيل ولغة الجهاز.</li>
+          <li><strong>الموقع التقريبي</strong> (على مستوى المدينة أو المنطقة، وليس موقعك الدقيق).</li>
+          <li>بيانات استخدام الإعلانات مثل مرات الظهور والنقر.</li>
+        </ul>
+        <p>تُستخدم هذه البيانات لعرض إعلانات قد تكون <strong>مخصّصة</strong> بحسب اهتماماتك، ولقياس أداء الإعلانات ومنع الاحتيال. تخضع هذه البيانات لسياسة خصوصية Google، ويمكنك الاطّلاع عليها من هنا: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></p>
+        <p><strong>إلغاء تخصيص الإعلانات:</strong> يمكنك في أي وقت إيقاف الإعلانات المخصّصة من إعدادات جهازك: <strong>الإعدادات ← الخصوصية ← الإعلانات ← حذف معرّف الإعلانات</strong> (قد يختلف المسار قليلاً حسب جهازك)، أو من صفحة إعدادات إعلانات Google: <a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>. بعد الإلغاء ستستمر الإعلانات في الظهور لكن دون تخصيص.</p>
+
+        <h3>5. البيانات التي لا نجمعها</h3>
+        <ul>
+          <li>لا نجمع الاسم أو البريد الإلكتروني أو رقم الهاتف.</li>
+          <li>لا نصل إلى جهات الاتصال أو الصور أو الملفات أو الكاميرا أو الميكروفون.</li>
+          <li>لا نتتبع موقعك الدقيق، ولا نستخدم أدوات تحليلات أو تتبّع خاصة بنا.</li>
+          <li>لا نبيع بيانات المستخدمين ولا نشاركها مع أي طرف ثالث — باستثناء بيانات الإعلانات التي تجمعها Google AdMob كما هو موضّح أعلاه.</li>
+        </ul>
+
+        <h3>6. أذونات التطبيق</h3>
+        <p>يحتاج التطبيق إلى إذن <strong>الوصول إلى الإنترنت</strong> فقط، وذلك لتحميل الإعلانات من AdMob وتشغيل روابط سياسة الخصوصية. محتوى التفسيرات نفسه يعمل بالكامل دون اتصال بالإنترنت.</p>
+
+        <h3>7. خصوصية الأطفال</h3>
+        <p>التطبيق موجّه للجمهور العام، ولا يجمع عمداً أي بيانات شخصية من الأطفال. وبما أن التطبيق لا يجمع بيانات شخصية أصلاً ولا يتطلب حساباً، فلا توجد بيانات أطفال لدينا.</p>
+
+        <h3>8. التغييرات على هذه السياسة</h3>
+        <p>قد نحدّث هذه السياسة من وقت لآخر، وسيُنشر أي تحديث على هذه الصفحة نفسها مع تغيير تاريخ «آخر تحديث» في الأعلى. استمرارك في استخدام التطبيق بعد التحديث يعني قبولك للسياسة المعدّلة.</p>
+
+        <h3>9. التواصل معنا</h3>
+        <p>لأي سؤال أو طلب يتعلق بالخصوصية، راسلنا على: <a href="mailto:samehgalal101@gmail.com">samehgalal101@gmail.com</a></p>
+      </section>
+
+      <!-- ================= English Summary ================= -->
+      <section class="card en" id="english" lang="en">
+        <h2>Privacy Policy — Summary in English</h2>
+        <p><strong>App:</strong> Dream Interpretation (تفسير الأحلام - معاني الأحلام) · Package: <code class="pkg">com.learnover.dreams</code> · Developer: Learn Over · Last updated: November 23, 2026.</p>
+        <ul>
+          <li><strong>No accounts:</strong> The app never asks you to sign up or sign in, and it does not collect your name, email address, phone number, or any other directly identifying personal information.</li>
+          <li><strong>On-device data only:</strong> Your favorites, search and browsing history, and the dreams you write in the "Write your dream" feature — together with their interpretations — are stored only on your device. They are never uploaded to any server.</li>
+          <li><strong>On-device only:</strong> Your history, favorites, and written dreams are stored only on your device. If you uninstall the app or change your device, this data will be lost and cannot be recovered.</li>
+          <li><strong>Advertising:</strong> The app shows ads through Google AdMob. Google may collect your Advertising ID, device information, and approximate location to serve personalized ads and measure ad performance, as described in Google's Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. You can opt out of personalized ads in your device settings (Settings → Privacy → Ads) or at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>.</li>
+          <li><strong>Permissions:</strong> Internet access only, used for loading ads. All interpretation content works fully offline.</li>
+          <li><strong>Contact:</strong> <a href="mailto:samehgalal101@gmail.com">samehgalal101@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <footer>
+        <div class="brand">تفسير الأحلام · Learn Over</div>
+        <p>سياسة الخصوصية سارية اعتباراً من 23 نوفمبر 2026 · التواصل: <a href="mailto:samehgalal101@gmail.com">samehgalal101@gmail.com</a></p>
+      </footer>
+    </div>
+  </body>
+</html>
