@@ -12,7 +12,8 @@ img{max-width:100%;height:auto;display:block}
 .hd .wrap{display:flex;align-items:center;gap:18px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;color:var(--navy)}
 .brand img{width:40px;height:40px;border-radius:11px}
-.brand small{display:none;font-weight:400;font-size:12px;color:var(--mut);margin-top:-6px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.2}
+.brand small{display:block;font-size:11px;font-weight:700;color:var(--skyd);letter-spacing:.5px}
 .nav{display:flex;gap:6px;margin-inline-start:auto}
 .nav a{padding:6px 14px;border-radius:99px;font-weight:700;font-size:15px;color:var(--mut)}
 .nav a:hover{background:#e8f6fe;color:var(--skyd)}
@@ -22,13 +23,9 @@ img{max-width:100%;height:auto;display:block}
 .hero:before{content:"";position:absolute;inset-inline-start:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.35),transparent 70%)}
 .hero:after{content:"";position:absolute;inset-inline-end:-80px;bottom:-140px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,91,.3),transparent 70%)}
 .hero .wrap{position:relative;z-index:1}
-.eyebrow{display:inline-block;background:rgba(56,189,248,.18);color:#bfe9fd;border:1px solid rgba(56,189,248,.35);padding:2px 14px;border-radius:99px;font-size:14px;font-weight:700;margin-bottom:14px}
 .hero h1{font-size:clamp(32px,5.4vw,56px);font-weight:900;line-height:1.25;max-width:760px}
 .hero h1 em{font-style:normal;color:var(--sky)}
 .hero p{max-width:600px;margin-top:14px;color:#cfe0f2;font-size:18px}
-.stats{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}
-.stats b{display:block;font-size:28px;font-weight:900;line-height:1.1;color:#fff}
-.stats span{font-size:14px;color:#a9c3de}
 .feat{margin-top:-70px;position:relative;z-index:2}
 .fcard{display:grid;grid-template-columns:1.15fr 1fr;background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(11,31,59,.35)}
 .fcard .im{aspect-ratio:16/9;background:#dbe8f5}
@@ -93,7 +90,7 @@ img{max-width:100%;height:auto;display:block}
 .rel h2{font-size:24px;font-weight:900;color:var(--navy);margin-bottom:14px}
 .rel .grid{grid-template-columns:repeat(2,1fr)}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.fcard{grid-template-columns:1fr}.fcard .tx{padding:22px}.fcard h2{font-size:24px}.nav{display:none}.yt{margin-inline-start:auto}}
-@media(max-width:560px){body{font-size:16px}.grid,.rel .grid{grid-template-columns:1fr}.hero{padding:34px 0 96px}.hero p{font-size:16px}.hd .wrap{height:58px}.brand{font-size:18px}.brand img{width:36px;height:36px}.sec{padding-top:40px}.cta{padding:24px}.body{font-size:17px}.body h2{font-size:23px}.stats{gap:20px}.hero h1{font-size:30px}}
+@media(max-width:560px){body{font-size:16px}.grid,.rel .grid{grid-template-columns:1fr}.hero{padding:34px 0 96px}.hero p{font-size:16px}.hd .wrap{height:58px}.brand{font-size:18px}.brand img{width:36px;height:36px}.sec{padding-top:40px}.cta{padding:24px}.body{font-size:17px}.body h2{font-size:23px}.hero h1{font-size:30px}}
 
 /* --- Added for kept v4 content structures: intro, summary, tip, warn --- */
 .article-intro{font-size:18px;font-weight:700;line-height:1.9;background:#e8f6fe;border-inline-start:4px solid var(--sky);border-radius:12px;padding:16px 18px;margin:22px auto 0;max-width:780px}
@@ -103,3 +100,22 @@ img{max-width:100%;height:auto;display:block}
 .watch-link{display:inline-flex;align-items:center;gap:8px;background:#f00;color:#fff;font-weight:700;padding:10px 22px;border-radius:12px}
 .tip{border-inline-start:4px solid #f5b83d;background:rgba(245,184,61,.12);padding:12px 16px;border-radius:12px;margin:12px 0}
 .warn{border-inline-start:4px solid var(--coral);background:rgba(255,107,91,.1);padding:12px 16px;border-radius:12px;margin:12px 0}
+
+/* --- Follow-up: clock-icon fix, About + vision, prev/next nav --- */
+.card .mt svg{width:16px;height:16px;stroke:var(--mut);fill:none;stroke-width:2}
+.about{padding:56px 0 8px}
+.about h2{font-size:28px;font-weight:900;color:var(--navy)}
+.about .lead{color:var(--mut);margin:10px 0 22px;max-width:780px;font-size:18px}
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.phase{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px}
+.phase .ph-tag{display:inline-block;background:#e8f6fe;color:var(--skyd);font-weight:700;font-size:13px;padding:1px 12px;border-radius:99px}
+.phase h3{font-size:19px;font-weight:900;color:var(--navy);margin:10px 0 6px}
+.phase p{font-size:15px;color:var(--mut);line-height:1.7}
+.vision{background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--sky);border-radius:12px;padding:18px 20px;margin-top:24px;font-size:18px;line-height:1.9}
+.about .note{color:var(--mut);margin-top:22px;max-width:780px}
+.about .note a{color:var(--skyd);font-weight:700}
+.pn{display:flex;justify-content:space-between;gap:14px;margin:48px 0 0;flex-wrap:wrap}
+.pn a{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;font-weight:700;padding:10px 22px;border-radius:12px}
+.pn a:hover{background:var(--skyd)}
+.pn a.next:only-child{margin-inline-start:auto}
+@media(max-width:900px){.road{grid-template-columns:1fr}}
