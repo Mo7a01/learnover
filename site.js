@@ -15,24 +15,6 @@
     });
   }
 
-  /* ---------- Category filter (homepage) ---------- */
-  var filters = document.getElementById('filters');
-  if(filters){
-    filters.addEventListener('click', function(e){
-      var btn = e.target.closest ? e.target.closest('.filter-btn') : null;
-      if(!btn) return;
-      var btns = filters.querySelectorAll('.filter-btn');
-      for(var i=0;i<btns.length;i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
-      var f = btn.getAttribute('data-filter');
-      var cards = document.querySelectorAll('#grid .card');
-      for(var j=0;j<cards.length;j++){
-        var c = cards[j];
-        c.style.display = (f === 'all' || c.getAttribute('data-cat') === f) ? '' : 'none';
-      }
-    });
-  }
-
   /* ---------- Hero slider (homepage) ---------- */
   var slider = document.getElementById('hero-slider');
   if(slider){
@@ -45,6 +27,8 @@
         slides[s].classList.toggle('active', s === idx);
         if(dots[s]) dots[s].classList.toggle('active', s === idx);
       }
+      var count = document.getElementById('slider-count');
+      if(count) count.textContent = (idx + 1) + ' / ' + slides.length;
     }
     function next(){ go(idx + 1); }
     function prev(){ go(idx - 1); }
