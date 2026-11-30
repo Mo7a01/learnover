@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="logo.png" />
 <title>موقع Learn Over - المقالات</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +30,8 @@ a{color:var(--sky-dark)}
 header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;box-shadow:0 2px 14px rgba(11,31,59,.35)}
 .header-in{max-width:1120px;margin:0 auto;padding:.65rem 1rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.25rem;color:#fff;text-decoration:none}
-.logo-mark{width:40px;height:40px;border-radius:10px;background:var(--sky);color:var(--navy);display:grid;place-items:center;font-family:'Montserrat',sans-serif;font-weight:800;font-size:.95rem;letter-spacing:-1px}
+.logo-img{width:40px;height:40px;border-radius:10px;flex:none}
+.footer-in .logo-img{vertical-align:middle;margin-inline-end:.35rem}
 .logo small{display:block;font-size:.68rem;font-weight:600;color:#bcd7f5;font-family:'Montserrat',sans-serif;letter-spacing:.4px}
 nav.main-nav{display:flex;gap:.25rem;margin-inline-start:auto;flex-wrap:wrap}
 nav.main-nav a{color:#dbeafe;text-decoration:none;font-weight:700;font-size:.95rem;padding:.5rem .8rem;border-radius:8px;min-height:2.25rem;display:inline-flex;align-items:center}
@@ -130,7 +131,7 @@ section{padding:2rem 0 .5rem}
 .channel p{margin:0;color:#c9dcf2;max-width:520px}
 .channel .btn{margin-inline-start:auto}
 
-/* Roadmap */
+/* About cards */
 .road{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
 .phase{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem}
 .phase .ph-tag{font-size:.78rem;font-weight:800;padding:.15rem .7rem;border-radius:999px;display:inline-block}
@@ -153,13 +154,13 @@ footer a{color:#fff;font-weight:700}
 <header>
   <div class="header-in">
     <a class="logo" href="#" id="logo-home">
-      <span class="logo-mark">LO</span>
+      <img src="logo.png" alt="Learn Over" class="logo-img">
       <span>Learn Over<small>Knowledge Without Limits</small></span>
     </a>
     <nav class="main-nav">
       <a href="#articles" data-goto="articles">المقالات</a>
       <a href="#channel">القناة</a>
-      <a href="#roadmap">خطة الموقع</a>
+      <a href="#about">عن Learn Over</a>
       <a class="btn-yt" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener">▶ يوتيوب</a>
     </nav>
   </div>
@@ -227,36 +228,35 @@ footer a{color:#fff;font-weight:700}
     </div>
   </section>
 
-  <!-- ======= ROADMAP ======= -->
-  <section id="roadmap">
-    <div class="sec-head"><h2>خطة الموقع</h2></div>
-    <p class="sec-sub">بنبدأ بالمقالات عشان نبني ثقة جوجل ونجيب زيارات حقيقية مستمرة — وبعدها نقرر الخطوات الجاية على أساس النتائج.</p>
+  <!-- ======= ABOUT ======= -->
+  <section id="about">
+    <div class="sec-head"><h2>عن Learn Over</h2></div>
+    <p class="sec-sub">Learn Over قناة وموقع تعليمي بالعربي — بنشرح إنجليزي الشغل والمقابلات، وحكايات التاريخ والحضارات، وأدوات التقنية اللي توفّر وقتك، بأسلوب بسيط وباللهجة المصرية، من غير تعقيد.</p>
     <div class="road">
       <div class="phase">
-        <span class="ph-tag ph-now">الآن — المرحلة الأولى</span>
-        <h3>المقالات وثقة جوجل</h3>
-        <p>نشر منتظم لمقالات تستهدف كلمات بحث حقيقية، وربط كامل بين المقالات وفيديوهات القناة.</p>
-        <ul><li>أول 10 مقالات — جاهزة هنا</li><li>الهدف: 30 مقالًا</li><li>فهرسة جوجل ومتابعة البحث</li></ul>
+        <span class="ph-tag ph-next">إنجليزي الشغل</span>
+        <h3>تتكلم إنجليزي بثقة في الشغل</h3>
+        <p>إزاي تعرّف نفسك، تعدّي المقابلة، وتكتب إيميلات رسمية صح — خطوات عملية تقدر تطبّقها من أول يوم.</p>
       </div>
       <div class="phase">
-        <span class="ph-tag ph-next">بعد الترافيك</span>
-        <h3>تكبير اللي نجح</h3>
-        <p>نبص على المقالات اللي جابت زيارات فعلية ونبني عليها سلاسل أعمق، ونوسّع التصنيفات الناجحة.</p>
-        <ul><li>سلاسل إنجليزي الشغل</li><li>سلاسل التاريخ والحضارات</li></ul>
+        <span class="ph-tag ph-next">التاريخ والحضارات</span>
+        <h3>حكايات أقدم الحضارات</h3>
+        <p>الأهرامات اتبنت إزاي؟ وإيه أسرار بلاد الرافدين؟ — تاريخ وحضارات بأسلوب قصصي ممتع.</p>
       </div>
       <div class="phase">
-        <span class="ph-tag ph-later">قرار لاحق</span>
-        <h3>الحسابات واللعبة</h3>
-        <p>حسابات المستخدمين ولعبة «تحدي حقيقة» مش ملغيين — مؤجلين لحد ما الترافيك يثبت، وساعتها نقرر بناءً على أرقام حقيقية.</p>
+        <span class="ph-tag ph-next">التقنية والمهارات</span>
+        <h3>أدوات ذكاء اصطناعي ومهارات الشغل</h3>
+        <p>فوايد وأضرار الذكاء الاصطناعي، وأدوات تشتغل بدالك، وبداية الفريلانس من الصفر.</p>
       </div>
     </div>
+    <p class="sec-sub" style="margin-top:1.2rem">كل مقال هنا ليه فيديو مطابق على قناة Learn Over على يوتيوب — اقرأ المقال، وبعدين شوف الفيديو عشان المعلومة تثبت. <a href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener">اشترك في القناة</a> وتابع كل جديد.</p>
   </section>
 
 </main>
 
 <footer>
   <div class="footer-in">
-    <span><b style="color:#fff">Learn Over</b> — Knowledge Without Limits · المعرفة بلا حدود</span>
+    <span><img src="logo.png" alt="Learn Over" class="logo-img"> <b style="color:#fff">Learn Over</b> — Knowledge Without Limits · المعرفة بلا حدود</span>
     <span><a href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/learnover" target="_blank" rel="noopener">Facebook</a></span>
   </div>
 </footer>
