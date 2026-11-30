@@ -89,7 +89,6 @@ section{padding:2rem 0 .5rem}
 .card:hover .card-cover img{transform:scale(1.05)}
 .card-cover .cover-num{position:absolute;top:.5rem;inset-inline-start:.8rem;font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.5rem;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.65)}
 .card-cover .cat{position:absolute;bottom:.6rem;inset-inline-start:.8rem;font-weight:800;font-size:.85rem;color:#fff;background:rgba(11,31,59,.72);padding:.15rem .7rem;border-radius:999px}
-.card-cover .play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
 .card-cover .play span{width:52px;height:52px;border-radius:50%;background:rgba(255,0,0,.92);color:#fff;display:grid;place-items:center;font-size:1.2rem;box-shadow:0 4px 16px rgba(0,0,0,.35)}
 .card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
 .card-body h3{margin:0;font-size:1.18rem;font-weight:800;line-height:1.5}
@@ -364,7 +363,7 @@ function renderGrid(filter){
   grid.innerHTML = '';
   ARTICLES.filter(function(a){ return filter==='all' || a.cat===filter; }).forEach(function(a){
     var card = document.createElement('div'); card.className='card';
-    card.innerHTML = '<div class="card-cover" data-open="'+a.id+'"><img src="'+a.img+'" alt="'+a.title+'" loading="lazy"><span class="cover-num">'+String(a.id).padStart(2,'0')+'</span><span class="cat">'+CATS[a.cat]+'</span><span class="play"><span>▶</span></span></div>'
+    card.innerHTML = '<div class="card-cover" data-open="'+a.id+'"><img src="'+a.img+'" alt="'+a.title+'" loading="lazy"><span class="cover-num">'+String(a.id).padStart(2,'0')+'</span><span class="cat">'+CATS[a.cat]+'</span></div>'
       + '<div class="card-body"><h3>'+a.title+'</h3><p>'+a.excerpt+'</p>'
       + '<div class="card-meta"><span>⏱ '+a.time+'</span><span>🎬 ليه فيديو على القناة</span></div>'
       + '<div class="card-actions"><button type="button" class="btn-read" data-open="'+a.id+'">اقرأ المقال</button>'
