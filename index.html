@@ -1,10 +1,23 @@
-<!doctype html><html lang="ar" dir="rtl"><head><!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-C5GEKN8XQP"></script>
+<!doctype html><html lang="ar" dir="rtl"><head><!-- Google tag (gtag.js) — deferred: loads on first interaction or 3.5s after window load -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-C5GEKN8XQP');
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-C5GEKN8XQP');
+(function(){
+  var loaded = false;
+  function loadGA(){
+    if (loaded) return; loaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-C5GEKN8XQP';
+    document.head.appendChild(s);
+  }
+  ['scroll','click','touchstart','keydown'].forEach(function(e){
+    window.addEventListener(e, loadGA, {once:true, passive:true});
+  });
+  window.addEventListener('load', function(){ setTimeout(loadGA, 3500); });
+})();
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>مقالات Learn Over | إنجليزي الشغل، التاريخ والحضارات، والذكاء الاصطناعي</title><meta name="description" content="مقالات Learn Over بالعربي: إنجليزي الشغل والمقابلات، تاريخ الحضارات، وأدوات الذكاء الاصطناعي — كل مقال مع فيديو من القناة."><link rel="canonical" href="https://learnover.com/">
@@ -14,8 +27,78 @@
 <meta name="twitter:description" content="مقالات Learn Over بالعربي: إنجليزي الشغل والمقابلات، تاريخ الحضارات، وأدوات الذكاء الاصطناعي — كل مقال مع فيديو من القناة.">
 <meta name="twitter:image" content="https://learnover.com/images/hero-bg.jpg">
 <meta name="theme-color" content="#0b1f3b"><link rel="icon" href="logo.webp">
-<link rel="preload" href="fonts/cairo700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/cairo400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css"><script type="application/ld+json">
+<link rel="preload" href="fonts/cairo700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/cairo400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/cairo900.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Cairo;font-weight:400;font-display:swap;src:url(fonts/cairo400.woff2) format("woff2")}
+@font-face{font-family:Cairo;font-weight:700;font-display:swap;src:url(fonts/cairo700.woff2) format("woff2")}
+@font-face{font-family:Cairo;font-weight:900;font-display:swap;src:url(fonts/cairo900.woff2) format("woff2")}
+:root{--sky:#38bdf8;--skyd:#0284c7;--coral:#ff6b5b;--navy:#0b1f3b;--ink:#13233f;--mut:#5b6b82;--bg:#f6f9fd;--card:#fff;--line:#e3eaf3;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.hd{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;color:var(--navy)}
+.brand img{width:40px;height:40px;border-radius:11px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.2}
+.brand small{display:block;font-size:11px;font-weight:700;color:var(--skyd);letter-spacing:.5px}
+.nav{display:flex;gap:6px;margin-inline-start:auto}
+.nav a{padding:6px 14px;border-radius:99px;font-weight:700;font-size:15px;color:var(--mut)}
+.yt{display:inline-flex;align-items:center;gap:7px;background:var(--coral);color:#fff;font-weight:700;padding:8px 16px;border-radius:99px;font-size:15px;white-space:nowrap}
+.yt svg{width:15px;height:15px;fill:#fff}
+.hero{background:linear-gradient(135deg,#0b1f3b 0%,#0e3a63 60%,#0c5a8f 100%);color:#fff;padding:56px 0 110px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset-inline-start:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.35),transparent 70%)}
+.hero:after{content:"";position:absolute;inset-inline-end:-80px;bottom:-140px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,91,.3),transparent 70%)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(32px,5.4vw,56px);font-weight:900;line-height:1.25;max-width:760px}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.hero p{max-width:600px;margin-top:14px;color:#cfe0f2;font-size:18px}
+.feat{margin-top:-70px;position:relative;z-index:2}
+.fcard{display:grid;grid-template-columns:1.15fr 1fr;background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(11,31,59,.35)}
+.fcard .im{aspect-ratio:16/9;background:#dbe8f5}
+.fcard .im img{width:100%;height:100%;object-fit:cover}
+.fcard .tx{padding:32px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.chip{display:inline-block;align-self:flex-start;background:#e8f6fe;color:var(--skyd);font-weight:700;font-size:13px;padding:1px 12px;border-radius:99px}
+.fcard h2{font-size:30px;line-height:1.35;font-weight:900;color:var(--navy)}
+.fcard p{color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:var(--navy);color:#fff;font-weight:700;padding:10px 22px;border-radius:12px;margin-top:6px}
+.sec{padding:56px 0 24px}
+.sec h2.t{font-size:28px;font-weight:900;color:var(--navy)}
+.cats{display:flex;gap:8px;margin:16px 0 26px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.cats::-webkit-scrollbar{display:none}
+.cats button{font:inherit;font-weight:700;font-size:15px;border:1px solid var(--line);background:#fff;color:var(--mut);padding:5px 18px;border-radius:99px;cursor:pointer;white-space:nowrap}
+.cats button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card .im{aspect-ratio:16/9;position:relative;background:#dbe8f5}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .im .chip{position:absolute;top:10px;inset-inline-start:10px;background:#fff}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:19px;line-height:1.45;font-weight:900;color:var(--navy)}
+.card p{font-size:15px;color:var(--mut);line-height:1.7;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .mt{margin-top:auto;padding-top:8px;font-size:13px;color:var(--mut);display:flex;align-items:center;gap:6px}
+.card .mt svg{width:16px;height:16px;stroke:var(--mut);fill:none;stroke-width:2}
+.crumb{font-size:14px;color:var(--mut);padding:22px 0 8px}
+.crumb a{color:var(--skyd);font-weight:700}
+.ah{max-width:780px;margin:0 auto}
+.ah h1{font-size:clamp(28px,4.6vw,44px);font-weight:900;line-height:1.35;color:var(--navy);margin:8px 0 10px}
+.meta{display:flex;gap:16px;color:var(--mut);font-size:14px;flex-wrap:wrap}
+.meta span{display:inline-flex;align-items:center;gap:5px}
+.meta svg{width:15px;height:15px;stroke:var(--mut);fill:none;stroke-width:2}
+.article-intro{font-size:18px;font-weight:700;line-height:1.9;background:#e8f6fe;border-inline-start:4px solid var(--sky);border-radius:12px;padding:16px 18px;margin:22px auto 0;max-width:780px}
+.vid{max-width:780px;margin:26px auto 0}
+.facade{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#000}
+.facade img{width:100%;height:100%;object-fit:cover;opacity:.8}
+.facade i{position:absolute;inset:0;margin:auto;width:76px;height:54px;background:#f00;border-radius:16px;display:grid;place-items:center}
+.facade i:after{content:"";border-inline-start:20px solid #fff;border-block:11px solid transparent;transform:scaleX(-1)}
+.facade span{position:absolute;bottom:12px;inset-inline-start:14px;color:#fff;font-weight:700;font-size:14px;background:rgba(0,0,0,.55);padding:2px 12px;border-radius:99px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.fcard{grid-template-columns:1fr}.fcard .tx{padding:22px}.fcard h2{font-size:24px}.nav{display:none}.yt{margin-inline-start:auto}}
+@media(max-width:560px){body{font-size:16px}.grid{grid-template-columns:1fr}.hero{padding:34px 0 96px}.hero p{font-size:16px}.hd .wrap{height:58px}.brand{font-size:18px}.brand img{width:36px;height:36px}.sec{padding-top:40px}.hero h1{font-size:30px}}
+</style>
+<link rel="preload" href="style.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="style.css"></noscript><script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "WebSite", "name": "Learn Over", "url": "https://learnover.com/", "inLanguage": "ar", "description": "مقالات Learn Over بالعربي: إنجليزي الشغل والمقابلات، تاريخ الحضارات، وأدوات الذكاء الاصطناعي — كل مقال مع فيديو من القناة."}
 </script>
 <script type="application/ld+json">
@@ -24,7 +107,7 @@
 <nav class="nav" aria-label="القائمة"><a href="/#articles">المقالات</a><a href="/#articles">التصنيفات</a><a href="/#about">عن Learn Over</a><a href="/#channel">القناة</a></nav>
 <a class="yt" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>يوتيوب</a></div></header><main><section class="hero"><div class="wrap"><h1>اتعلّم حاجة جديدة كل يوم، <em>بالعربي وببساطة</em></h1><p>مقالات عملية في إنجليزي الشغل، تاريخ الحضارات، والذكاء الاصطناعي. كل مقال معاه فيديو على القناة.</p>
 </div></section>
-<div class="wrap feat"><a class="fcard" href="articles/ai-pros-cons.html"><div class="im"><img src="images/a5-ai.webp" alt="غلاف مقال فوايد وأضرار الذكاء الاصطناعي" width="800" height="450" fetchpriority="high"></div><div class="tx"><span class="chip">التقنية والمهارات · مقال مميز</span><h2>فوايد وأضرار الذكاء الاصطناعي</h2><p>الذكاء الاصطناعي بقى في تليفونك وشغلك والمستشفى — بس هو فعلًا نعمة ولا نِقْمَة؟ 4 فوايد و4 أضرار بصراحة، وفي الآخر إزاي تستخدمه صح.</p><span class="btn">اقرأ المقال</span></div></a></div>
+<div class="wrap feat"><a class="fcard" href="articles/ai-pros-cons.html"><div class="im"><img src="images/a5-ai.webp" srcset="images/a5-ai-640.webp 640w, images/a5-ai.webp 800w" sizes="(max-width:560px) 100vw, 560px" width="800" height="450" alt="غلاف مقال فوايد وأضرار الذكاء الاصطناعي" fetchpriority="high"></div><div class="tx"><span class="chip">التقنية والمهارات · مقال مميز</span><h2>فوايد وأضرار الذكاء الاصطناعي</h2><p>الذكاء الاصطناعي بقى في تليفونك وشغلك والمستشفى — بس هو فعلًا نعمة ولا نِقْمَة؟ 4 فوايد و4 أضرار بصراحة، وفي الآخر إزاي تستخدمه صح.</p><span class="btn">اقرأ المقال</span></div></a></div>
 <section class="sec wrap" id="articles"><h2 class="t">كل المقالات</h2><div class="cats" id="cats"><button class="on" data-f="all">الكل</button><button data-f="work">إنجليزي الشغل</button><button data-f="tech">التقنية والمهارات</button><button data-f="history">التاريخ والحضارات</button></div>
 <div class="grid" id="grid"><a class="card" data-cat="work" href="articles/introduce-yourself.html"><div class="im"><img src="images/a1-intro-sm.webp" alt="غلاف مقال عرّف نفسك في 60 ثانية" width="480" height="270" loading="lazy" decoding="async"><span class="chip">إنجليزي الشغل</span></div><div class="bd"><h3>عرّف نفسك في 60 ثانية</h3><p>أول سؤال في أي مقابلة هو «Tell me about yourself» — معادلة بسيطة من 3 أجزاء، و8 جمل جاهزة، وحوار مقابلة كامل تقوله ورايا، من غير ما تتلخبط.</p><div class="mt">8 دقيقة قراءة</div></div></a><a class="card" data-cat="work" href="articles/interview-questions.html"><div class="im"><img src="images/a2-interview-sm.webp" alt="غلاف مقال أصعب أسئلة المقابلة وإجاباتها" width="480" height="270" loading="lazy" decoding="async"><span class="chip">إنجليزي الشغل</span></div><div class="bd"><h3>أصعب أسئلة المقابلة وإجاباتها</h3><p>أصعب سؤال هو الأول: «عرّف نفسك». نموذج إجابة كامل بالإنجليزي، مفكّك جملة جملة عشان تعمله على شغلك أنت — والأخطاء اللي بتضيّع المقابلة.</p><div class="mt">8 دقيقة قراءة</div></div></a><a class="card" data-cat="work" href="articles/formal-email.html"><div class="im"><img src="images/a3-email-sm.webp" alt="غلاف مقال إزاي تكتب إيميل رسمي بالإنجليزي" width="480" height="270" loading="lazy" decoding="async"><span class="chip">إنجليزي الشغل</span></div><div class="bd"><h3>إزاي تكتب إيميل رسمي بالإنجليزي</h3><p>بعت إيميل لمديرك وقعدت تفكر: كتبت صح ولا غلطت؟ الإيميل الرسمي ليه شكل ثابت في 5 خطوات — وبجمل جاهزة تنسخها في شغلك من أول يوم.</p><div class="mt">7 دقيقة قراءة</div></div></a><a class="card" data-cat="work" href="articles/english-mistakes.html"><div class="im"><img src="images/a4-mistakes-sm.webp" alt="غلاف مقال أشهر أخطاء الإنجليزي في الشغل" width="480" height="270" loading="lazy" decoding="async"><span class="chip">إنجليزي الشغل</span></div><div class="bd"><h3>أشهر أخطاء الإنجليزي في الشغل</h3><p>إنجليزيتك كويسة بس الناس بتفهمك غلط في الشغل؟ المشكلة غالبًا في 7 أخطاء صغيرة بيعملها أغلب الناس من غير ما ياخدوا بالهم — اعرف الغلط والصح.</p><div class="mt">7 دقيقة قراءة</div></div></a><a class="card" data-cat="tech" href="articles/ai-pros-cons.html"><div class="im"><img src="images/a5-ai-sm.webp" alt="غلاف مقال فوايد وأضرار الذكاء الاصطناعي" width="480" height="270" loading="lazy" decoding="async"><span class="chip">التقنية والمهارات</span></div><div class="bd"><h3>فوايد وأضرار الذكاء الاصطناعي</h3><p>الذكاء الاصطناعي بقى في تليفونك وشغلك والمستشفى — بس هو فعلًا نعمة ولا نِقْمَة؟ 4 فوايد و4 أضرار بصراحة، وفي الآخر إزاي تستخدمه صح.</p><div class="mt">6 دقيقة قراءة</div></div></a><a class="card" data-cat="tech" href="articles/ai-tools.html"><div class="im"><img src="images/a6-aitools-sm.webp" alt="غلاف مقال أدوات ذكاء اصطناعي تساعدك في الشغل" width="480" height="270" loading="lazy" decoding="async"><span class="chip">التقنية والمهارات</span></div><div class="bd"><h3>أدوات ذكاء اصطناعي تساعدك في الشغل</h3><p>زميلك بيخلص التقرير في نص ساعة وانت بتاخد 3 ساعات؟ الفرق غالبًا إنه بيستخدم أدوات ذكاء اصطناعي. 6 أدوات حقيقية توفر عليك ساعات كل أسبوع.</p><div class="mt">6 دقيقة قراءة</div></div></a><a class="card" data-cat="tech" href="articles/freelance.html"><div class="im"><img src="images/a7-freelance-sm.webp" alt="غلاف مقال بداية الفريلانس" width="480" height="270" loading="lazy" decoding="async"><span class="chip">التقنية والمهارات</span></div><div class="bd"><h3>بداية الفريلانس</h3><p>نفسك تشتغل من البيت وتكسب بالدولار؟ الفريلانس مش حلم بعيد ولا سحر — 5 خطوات عملية بالترتيب توصلك لأول عميل، وأخطاء المبتدئين اللي لازم تتجنبها.</p><div class="mt">6 دقيقة قراءة</div></div></a><a class="card" data-cat="history" href="articles/pyramids.html"><div class="im"><img src="images/a8-pyramids-sm.webp" alt="غلاف مقال الأهرامات اتبنت إزاي؟" width="480" height="270" loading="lazy" decoding="async"><span class="chip">التاريخ والحضارات</span></div><div class="bd"><h3>الأهرامات اتبنت إزاي؟</h3><p>عارف الأهرامات اتبنت إزاي؟ حقائق بسيطة ومذهلة من فيديو Learn Over القصير: عمرها، وزن الحجر الواحد، وحقيقة العمال اللي بنوها.</p><div class="mt">6 دقيقة قراءة</div></div></a><a class="card" data-cat="history" href="articles/mesopotamia.html"><div class="im"><img src="images/a9-mesopotamia-sm.webp" alt="غلاف مقال أقدم الحضارات: بلاد الرافدين" width="480" height="270" loading="lazy" decoding="async"><span class="chip">التاريخ والحضارات</span></div><div class="bd"><h3>أقدم الحضارات: بلاد الرافدين</h3><p>قبل الأهرامات بآلاف السنين، بين نهري دجلة والفرات، بدأت أول حضارة في التاريخ: السومريون اخترعوا الكتابة، وبنوا الزقورات، وحمورابي كتب أول قانون.</p><div class="mt">6 دقيقة قراءة</div></div></a><a class="card" data-cat="work" href="articles/movies.html"><div class="im"><img src="images/a10-movies-sm.webp" alt="غلاف مقال إزاي تتعلم إنجليزي من الأفلام والمسلسلات" width="480" height="270" loading="lazy" decoding="async"><span class="chip">إنجليزي الشغل</span></div><div class="bd"><h3>إزاي تتعلم إنجليزي من الأفلام والمسلسلات</h3><p>بتتفرج على أفلام ومسلسلات بالإنجليزي ومش بتتعلم حاجة؟ المشكلة في الطريقة، مش فيك. طريقة عملية في 5 خطوات تخلي أي فيلم درس إنجليزي كامل.</p><div class="mt">6 دقيقة قراءة</div></div></a></div>
 <div class="cta" id="channel"><div><h2>كل مقال ليه فيديو على القناة</h2><p>اشترك وتابع الجديد أول بأول.</p></div><a class="yt" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>اشترك في Learn Over</a></div></section>
