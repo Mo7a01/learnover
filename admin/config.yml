@@ -1,0 +1,111 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# لوحة تحكم Learn Over — Sveltia CMS v5
+# الدخول: افتح /admin/ على الموقع وسجّل الدخول برمز GitHub الخاص بك
+# (Fine-grained PAT بصلاحية Contents قراءة+كتابة على Mo7a01/learnover).
+# لا يوجد أي رمز محفوظ هنا — الرمز يُلصق في صفحة الدخول فقط.
+backend:
+  name: github
+  repo: Mo7a01/learnover
+  branch: main
+
+# الصور تُرفع إلى مجلد images في جذر المستودع، وتظهر على الموقع على /images/...
+media_folder: images
+public_folder: /images
+
+# لا تكتب الحقول الاختيارية الفارغة في الملفات (حتى لا تكسر البناء)
+output:
+  omit_empty_optional_fields: true
+
+collections:
+  - name: articles
+    label: المقالات
+    label_singular: مقال
+    folder: src/articles
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [order, title]
+    fields:
+      - { label: العنوان, name: title, widget: string }
+      - { label: الوصف, name: description, widget: text }
+      - label: التصنيفات
+        name: categories
+        widget: select
+        multiple: true
+        options:
+          - { label: إنجليزي الشغل, value: work }
+          - { label: التقنية والمهارات, value: tech }
+          - { label: الذكاء الاصطناعي, value: ai }
+          - { label: التاريخ والحضارات, value: history }
+          - { label: الكورسات, value: courses }
+      - { label: صورة الغلاف, name: cover, widget: image, required: false, hint: "اسم الملف فقط، مثال: a3-email.jpg" }
+      - { label: الصورة المصغّرة (للبطاقات), name: thumb, widget: image, required: false, hint: "النسخة الصغيرة ‎-sm، مثال: a3-email-sm.webp" }
+      - { label: الغلاف بصيغة WebP, name: coverWebp, widget: image, required: false }
+      - { label: الغلاف بعرض 640, name: cover640, widget: image, required: false }
+      - { label: مدة القراءة (بالدقائق), name: reading, widget: number }
+      - { label: التاريخ المعروض, name: dateAr, widget: string, hint: "مثال: 30 نوفمبر 2026" }
+      - { label: تاريخ النشر, name: datePublished, widget: datetime, date_format: YYYY-MM-DD, time_format: false }
+      - { label: المقدمة, name: intro, widget: text }
+      - label: نوع المقال
+        name: variant
+        widget: select
+        default: v5
+        options:
+          - { label: عادي, value: v5 }
+          - { label: كورس, value: course }
+      - label: الواجهة بعد المقدمة
+        name: facade
+        widget: select
+        default: video
+        options:
+          - { label: فيديو يوتيوب, value: video }
+          - { label: رابط القناة, value: channel }
+          - { label: صندوق التسجيل, value: enroll }
+          - { label: بدون, value: none }
+      - { label: معرّف فيديو يوتيوب, name: videoId, widget: string, required: false, hint: "الحروف بعد v= في رابط يوتيوب" }
+      - { label: تاريخ الفيديو, name: videoDate, widget: string, required: false, hint: "مثال: 2026-11-29T19:00:00+02:00" }
+      - label: صندوق التسجيل
+        name: enroll
+        widget: object
+        required: false
+        fields:
+          - { label: العنوان, name: title, widget: string }
+          - { label: النص, name: text, widget: string }
+          - { label: الرابط, name: url, widget: string }
+          - { label: نص الزر, name: label, widget: string }
+          - { label: يفتح في تبويب جديد, name: external, widget: boolean, required: false, default: true }
+          - { label: زر تحميل, name: download, widget: boolean, required: false, default: false }
+      - { label: الترتيب, name: order, widget: number, hint: "ترتيب المقال في القائمة الرئيسية" }
+      - { label: المقال السابق, name: prev, widget: string, required: false, hint: "معرّف المقال (اسم الملف بدون ‎.md)" }
+      - { label: المقال التالي, name: next, widget: string, required: false, hint: "معرّف المقال (اسم الملف بدون ‎.md)" }
+      - { label: محتوى بعد الأسئلة الشائعة, name: afterFaq, widget: text, required: false, hint: "HTML خام — قسم الروابط في نهاية بعض المقالات" }
+      - label: الأسئلة الشائعة
+        name: faq
+        widget: list
+        required: false
+        fields:
+          - { label: السؤال, name: q, widget: string }
+          - { label: الإجابة, name: a, widget: text }
+      - label: مقالات ذات صلة
+        name: related
+        widget: list
+        required: false
+        field: { label: معرّف المقال, name: slug, widget: string, hint: "اسم الملف بدون ‎.md" }
+      - { label: المحتوى, name: body, widget: markdown }
+
+  - name: pages
+    label: الصفحات
+    files:
+      - label: عن Learn Over
+        name: about
+        file: src/pages/about.md
+        fields:
+          - { label: العنوان, name: title, widget: string }
+          - { label: الوصف, name: description, widget: string }
+          - { label: المحتوى, name: body, widget: markdown }
+      - label: سياسة الخصوصية
+        name: privacy
+        file: src/pages/privacy-policy.md
+        fields:
+          - { label: العنوان, name: title, widget: string }
+          - { label: الوصف, name: description, widget: string }
+          - { label: المحتوى, name: body, widget: markdown }
