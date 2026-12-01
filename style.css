@@ -34,6 +34,8 @@ img{max-width:100%;height:auto;display:block}
 .chip{display:inline-block;align-self:flex-start;background:#e8f6fe;color:var(--skyd);font-weight:700;font-size:13px;padding:1px 12px;border-radius:99px}
 .fcard h2{font-size:30px;line-height:1.35;font-weight:900;color:var(--navy)}
 .fcard p{color:var(--mut)}
+.fcard h2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fcard .tx p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .btn{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:var(--navy);color:#fff;font-weight:700;padding:10px 22px;border-radius:12px;margin-top:6px}
 .btn:hover{background:var(--skyd)}
 .sec{padding:56px 0 24px}
