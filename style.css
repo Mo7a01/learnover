@@ -121,7 +121,10 @@ img{max-width:100%;height:auto;display:block}
 @media(max-width:900px){.road{grid-template-columns:1fr}}
 
 /* --- Promo banners (house ads, not AdSense) --- */
-.cta.promo{margin:34px 0}
+.cta.promo{max-width:780px;margin:34px auto;background:#e8f2fb;color:var(--navy);border-radius:0}
+.cta.promo h2{color:var(--navy)}
+.cta.promo p{color:#4b5b70}
+.cta.promo .yt,.cta.promo .fb,.cta.promo .tk{border-radius:0}
 .fb{display:inline-flex;align-items:center;gap:7px;background:#1877F2;color:#fff;font-weight:700;padding:8px 16px;border-radius:99px;font-size:15px;white-space:nowrap}
 .tk{display:inline-flex;align-items:center;gap:7px;background:#111;color:#fff;font-weight:700;padding:8px 16px;border-radius:99px;font-size:15px;white-space:nowrap}
 .cta .fb,.cta .tk{padding:12px 26px;font-size:17px}
