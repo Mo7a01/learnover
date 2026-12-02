@@ -25,6 +25,7 @@ enroll:
   label: تحميل الجدول PDF
   download: true
 prev: egyptian-civilization
+next: highest-paying-jobs-skills-2027
 faq:
 - q: كم ساعة مذاكرة يوميًا تكفي؟
   a: |-
