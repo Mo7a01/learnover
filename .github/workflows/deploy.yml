@@ -1,0 +1,67 @@
+# Build the Learn Over Eleventy site and deploy it to GitHub Pages.
+# Runs on every push to main. The site is built from src/ with Eleventy v3;
+# Sveltia CMS lives at /admin/ (static files, copied through untouched).
+# Repo-root folders that the live site also hosts (Dream/, privacy-policy/,
+# sales/, CNAME) are copied into the built site by Eleventy passthrough
+# (see .eleventy.js) — they must exist at the repo root when this runs.
+# The CNAME is copied explicitly as a safety net so the custom domain
+# (learnover.com) is never lost by a deploy.
+name: Deploy Learn Over to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build with Eleventy
+        run: npx eleventy
+
+      - name: Preserve custom domain (CNAME)
+        run: |
+          if [ -f CNAME ]; then
+            cp CNAME _site/CNAME
+            echo "CNAME copied to _site"
+          else
+            echo "No CNAME file in repo root — skipping (site will use the default github.io address)"
+          fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
