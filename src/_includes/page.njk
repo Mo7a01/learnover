@@ -1,0 +1,23 @@
+{% extends "base.njk" %}
+{% block headExtra %}
+{% set pageLd = {"@context": "https://schema.org", "@type": ldType, "name": ldName, "description": description, "url": site.url + page.url, "inLanguage": "ar", "isPartOf": {"@type": "WebSite", "name": site.name, "url": site.url + "/"} } %}
+<script type="application/ld+json">
+{{ pageLd | json2 | safe }}
+</script>
+{% set crumbLd = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": site.url + "/"}, {"@type": "ListItem", "position": 2, "name": ldName, "item": site.url + page.url}]} %}
+<script type="application/ld+json">
+{{ crumbLd | json2 | safe }}
+</script>
+{% endblock %}
+{% block content %}
+<main class="wrap"><nav class="crumb" aria-label="مسار التنقل"><a href="/">الرئيسية</a> / {{ ldName }}</nav>
+<div class="ah"><h1>{{ title }}</h1><div class="meta"><span>فريق Learn Over</span><span>{{ dateAr }}</span></div></div>
+{% if bodyTag %}
+<{{ bodyTag }} class="{{ bodyClass }}">
+{{ content | safe }}
+</{{ bodyTag }}>
+{% else %}
+{{ content | safe }}
+{% endif %}
+</main>
+{% endblock %}

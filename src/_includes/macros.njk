@@ -1,0 +1,3 @@
+{% macro card(a, cat, catName, href, imgPrefix, withIcon) %}
+<a class="card" data-cat="{{ cat }}" href="{{ href }}"><div class="im"><img src="{{ imgPrefix }}images/{{ a.data.thumb | imgfile }}" alt="غلاف مقال {{ a.data.title }}" width="480" height="270" loading="lazy" decoding="async"><span class="chip">{{ catName }}</span></div><div class="bd"><h3>{{ a.data.title }}</h3><p>{{ a.data.description }}</p><div class="mt">{% if withIcon %}<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{% endif %}{{ a.data.reading }} دقيقة قراءة</div></div></a>
+{% endmacro %}
