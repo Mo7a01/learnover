@@ -10,7 +10,9 @@ reading: 6
 dateAr: 30 نوفمبر 2026
 datePublished: '2026-11-30'
 variant: v5
-facade: channel
+facade: video
+videoId: XmoXCBS9QO4
+videoDate: '2026-12-01T21:00:00+02:00'
 intro: |-
   عارف الأهرامات اتبنت إزاي؟ دي من أكتر الأسئلة اللي بتتسأل عن أعظم بناء في التاريخ — البناء الوحيد الباقي من عجائب الدنيا السبع، ولسه واقف بعد آلاف السنين. في المقال ده هنمشي في الحقائق المثبتة: اتبنت امتى وليه، أرقامها الحقيقية، مين اللي بناها فعلًا، وإزاي الحجارة العملاقة دي اتنقلت واتركبت.
 related:
@@ -75,5 +77,5 @@ faq:
 <div class="article-summary">
         <h2>الخلاصة</h2>
         <p>الخلاصة: الأهرامات اتبنت من أكتر من 4500 سنة كمقابر ملكية، وبناها عمال مصريين مهرة مش عبيد، وهرم خوفو فضل أطول مبنى في العالم لآلاف السنين. أعظم بناء في التاريخ لسه واقف وبيحكي قصته لحد النهاردة.</p>
-        <a class="watch-link" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener">▶ شاهد الفيديو على القناة</a>
+        <a class="watch-link" href="https://www.youtube.com/watch?v=XmoXCBS9QO4" target="_blank" rel="noopener">▶ شاهد الفيديو على القناة</a>
       </div>
