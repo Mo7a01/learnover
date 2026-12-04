@@ -1,0 +1,99 @@
+{% extends "base.njk" %}
+{% block headExtra %}
+{% set articleLd = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": description, "image": site.url + "/images/" + (cover | imgfile), "author": {"@type": "Organization", "name": "Learn Over", "url": site.url + "/"}, "publisher": {"@type": "Organization", "name": "Learn Over", "url": site.url + "/", "logo": {"@type": "ImageObject", "url": site.url + "/logo.png"} }, "datePublished": datePublished, "dateModified": datePublished, "mainEntityOfPage": {"@type": "WebPage", "@id": site.url + "/articles/" + page.fileSlug + ".html"}, "inLanguage": "ar"} %}
+<script type="application/ld+json">
+{{ articleLd | json2 | safe }}
+</script>
+{% if videoId %}
+{% set videoLd = {"@context": "https://schema.org", "@type": "VideoObject", "name": title, "description": description, "thumbnailUrl": site.url + "/images/" + (cover | imgfile), "uploadDate": videoDate, "embedUrl": "https://www.youtube-nocookie.com/embed/" + videoId, "contentUrl": "https://www.youtube.com/watch?v=" + videoId} %}
+<script type="application/ld+json">
+{{ videoLd | json2 | safe }}
+</script>
+{% endif %}
+{% set crumbItems = [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": site.url + "/"}] %}
+{% for c in categories %}{% set _ = crumbItems.push({"@type": "ListItem", "position": loop.index + 1, "name": cats[c], "item": site.url + "/categories/" + c + ".html"}) %}{% endfor %}
+{% set _ = crumbItems.push({"@type": "ListItem", "position": (categories | length) + 2, "name": title, "item": site.url + "/articles/" + page.fileSlug + ".html"}) %}
+{% set crumbLd = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbItems} %}
+<script type="application/ld+json">
+{{ crumbLd | json2 | safe }}
+</script>
+{% if faq %}
+{% set faqLd = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": []} %}
+{% for item in faq %}{% set ans = {"@type": "Answer", "text": item.a} %}{% set q = {"@type": "Question", "name": item.q, "acceptedAnswer": ans} %}{% set _ = faqLd.mainEntity.push(q) %}{% endfor %}
+<script type="application/ld+json">
+{{ faqLd | json2 | safe }}
+</script>
+{% endif %}
+{% if variant == "course" %}
+<style>
+.enroll{max-width:780px;margin:26px auto 0;background:linear-gradient(120deg,#0b1f3b,#0e3a63);border-radius:18px;padding:24px 26px;color:#fff;text-align:center}
+.enroll h2{font-size:22px;font-weight:900;margin-bottom:6px}
+.enroll p{color:#cfe0f2;margin-bottom:14px}
+.enroll .btn{background:#fff;color:#0b1f3b}
+.enroll .btn:hover{background:#e8f6fe}
+.facts{max-width:780px;margin:18px auto;background:#fff;border:1px solid #e3eaf3;border-radius:18px;overflow:hidden;font-size:16px}
+.facts .frow{display:flex;border-bottom:1px solid #e3eaf3}
+.facts .frow:last-child{border-bottom:0}
+.facts .flab{flex:0 0 140px;font-weight:700;color:#0284c7;background:#e8f6fe;padding:10px 14px}
+.facts .fval{flex:1;padding:10px 14px}
+.cover{max-width:980px;margin:22px auto 0;border-radius:22px;overflow:hidden;box-shadow:0 18px 44px -24px rgba(11,31,59,.5)}
+.cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:560px){.facts .frow{flex-direction:column}.facts .flab{flex:none;padding-bottom:2px}}
+</style>
+{% endif %}
+{% endblock %}
+{% block content %}
+{% from "promo.njk" import tk as promoTK %}
+{% from "macros.njk" import card %}
+<main class="wrap">
+{% if variant == "course" %}
+<nav class="crumb" aria-label="مسار التنقل"><a href="../">الرئيسية</a>{% for c in categories %}<span>›</span><a href="../categories/{{ c }}.html">{{ cats[c] }}</a>{% endfor %}<span>›</span><span>{{ title }}</span></nav>
+{% else %}
+<nav class="crumb" aria-label="مسار التنقل"><a href="../">الرئيسية</a>{% for c in categories %} / <a href="../categories/{{ c }}.html">{{ cats[c] }}</a>{% endfor %} / {{ title }}</nav>
+{% endif %}
+<div class="ah">{% for c in categories %}<span class="chip">{{ cats[c] }}</span>{% endfor %}<h1>{{ title }}</h1>{% if variant == "course" %}<div class="meta"><span class="m"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{{ reading }} دقيقة قراءة</span><span class="m">فريق Learn Over</span><span class="m">{{ dateAr }}</span></div>{% else %}<div class="meta"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>{{ reading }} دقيقة قراءة</span><span>فريق Learn Over</span><span>{{ dateAr }}</span></div>{% endif %}</div>
+{% if variant == "course" %}
+<div class="article-intro"><p>{{ intro }}</p></div>
+{% else %}
+<p class="article-intro">{{ intro }}</p>
+{% endif %}
+{% if facade == "video" %}
+<div class="vid cover"><button class="facade" id="fc" aria-label="تشغيل الفيديو"><img src="../images/{{ thumb }}" alt="" width="480" height="270" fetchpriority="high"><i></i><span>شاهد الفيديو هنا</span></button></div>
+{% elif facade == "channel" %}
+<div class="vid cover"><a class="facade" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener" aria-label="شاهد الفيديو على القناة"><img src="../images/{{ thumb }}" alt="" width="480" height="270" fetchpriority="high"><i></i><span>شاهد الفيديو على القناة</span></a></div>
+{% elif facade == "enroll" %}
+<div class="cover"><img src="../images/{{ cover | imgfile }}" alt="غلاف مقال {{ title }}" width="800" height="450" loading="lazy" decoding="async"></div>
+<div class="enroll"><h2>{{ enroll.title }}</h2><p>{{ enroll.text }}</p><a class="btn" href="{{ enroll.url }}"{% if enroll.external %} target="_blank" rel="noopener"{% endif %}{% if enroll.download %} download{% endif %}>{{ enroll.label }}</a></div>
+{% endif %}
+<article class="body">
+{{ content | promoBanners | safe }}
+{{ promoTK() }}
+{% if faq %}
+<section class="faq">
+        <h2>أسئلة شائعة</h2>
+        {% for item in faq %}<details><summary>{{ item.q | safe }}</summary><p>{{ item.a | safe }}</p></details>
+        {% endfor %}</section>
+{% endif %}
+{% if afterFaq %}
+{{ afterFaq | safe }}
+{% endif %}
+</article>
+<section class="rel"><h2>مقالات ذات صلة</h2><div class="grid">
+{% for slug in related %}{% set ra = collections.articlesBySlug[slug] %}{% if ra %}{{ card(ra, ra.data.categories[0], cats[ra.data.categories[0]], slug + ".html", "../", true) }}{% endif %}{% endfor %}
+</div></section>
+{% if variant == "course" %}
+<nav class="pn" aria-label="المقال السابق والتالي">{% if prev %}<a href="{{ prev }}.html"><span>السابق</span><strong>{{ collections.articlesBySlug[prev].data.title }}</strong></a>{% endif %}{% if next %}<a href="{{ next }}.html"><span>التالي</span><strong>{{ collections.articlesBySlug[next].data.title }}</strong></a>{% endif %}</nav>
+{% else %}
+<nav class="pn" aria-label="المقال السابق والتالي">{% if prev %}<a class="prev" href="{{ prev }}.html">← السابق: {{ collections.articlesBySlug[prev].data.title }}</a>{% endif %}{% if next %}<a class="next" href="{{ next }}.html">التالي: {{ collections.articlesBySlug[next].data.title }} →</a>{% endif %}</nav>
+{% endif %}
+{% if variant == "course" %}
+<div class="cta"><h2>تابع Learn Over على يوتيوب</h2><p>فيديوهات إنجليزي الشغل والحضارات والذكاء الاصطناعي — اشترك عشان يوصلك الجديد.</p><a class="btn" href="https://www.youtube.com/@Learnover">اشترك في قناة Learn Over على يوتيوب</a></div>
+{% else %}
+<div class="cta"><div><h2>تابع Learn Over على يوتيوب</h2><p>كل مقال هنا ليه فيديو على القناة — اشترك عشان يوصلك كل جديد.</p></div><a class="yt" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>اشترك في قناة Learn Over على يوتيوب</a></div>
+{% endif %}
+</main>
+{% endblock %}
+{% block bodyExtra %}
+{% if videoId %}<script>document.getElementById('fc').onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/{{ videoId }}?autoplay=1';f.allow='autoplay;encrypted-media;picture-in-picture';f.allowFullscreen=true;f.title='فيديو المقال';this.replaceWith(f)}</script>
+{% endif %}
+{% endblock %}
