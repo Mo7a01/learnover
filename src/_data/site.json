@@ -1,0 +1,83 @@
+{
+  "categories": [
+    {
+      "description": "مقالات إنجليزي الشغل من Learn Over: عرّف نفسك في المقابلة، وأصعب أسئلة المقابلة، والإيميل الرسمي، وأخطاء الإنجليزي في الشغل — 5 مقالات بالعربي مع فيديو.",
+      "name": "إنجليزي الشغل",
+      "order": [
+        "introduce-yourself",
+        "interview-questions",
+        "formal-email",
+        "english-mistakes",
+        "movies"
+      ],
+      "slug": "work"
+    },
+    {
+      "description": "مقالات التقنية والمهارات من Learn Over: فوايد وأضرار الذكاء الاصطناعي، وأدوات تساعدك في الشغل، وبداية الفريلانس — 3 مقالات بالعربي مع فيديو لكل مقال.",
+      "name": "التقنية والمهارات",
+      "order": [
+        "ai-pros-cons",
+        "ai-tools",
+        "freelance"
+      ],
+      "slug": "tech"
+    },
+    {
+      "description": "مقالات الذكاء الاصطناعي من Learn Over: فوايده وأضراره، وأدواته في الشغل، وكورس Elements of AI، وبرامج الصور والشات بالعربي — 7 مقالات بالعربي.",
+      "name": "الذكاء الاصطناعي",
+      "order": [
+        "ai-pros-cons",
+        "ai-tools",
+        "ai-essentials",
+        "ai-images",
+        "ai-chat-arabic",
+        "ai-study-tools",
+        "ready-prompts"
+      ],
+      "slug": "ai"
+    },
+    {
+      "description": "مقالات التاريخ والحضارات من Learn Over: الأهرامات اتبنت إزاي؟ وأقدم الحضارات: بلاد الرافدين، والحضارة المصرية القديمة — 3 مقالات بالعربي مع فيديو لكل مقال.",
+      "name": "التاريخ والحضارات",
+      "order": [
+        "pyramids",
+        "mesopotamia",
+        "egyptian-civilization"
+      ],
+      "slug": "history"
+    },
+    {
+      "description": "مقالات الكورسات المجانية من Learn Over: كورسات مجانية بشهادات معتمدة في الذكاء الاصطناعي والبرمجة والتسويق وغيرها — 11 مقالاً بالعربي.",
+      "name": "الكورسات",
+      "order": [
+        "ai-essentials",
+        "data-analytics",
+        "digital-marketing",
+        "cybersecurity",
+        "programming-cs50",
+        "ux-design",
+        "english-certificates",
+        "free-certificates",
+        "english-30-days",
+        "cv-skills",
+        "study-timetable"
+      ],
+      "slug": "courses"
+    }
+  ],
+  "description": "Learn Over — تعلّم إنجليزي الشغل والمقابلات، واكتشف تاريخ الحضارات، وأتقن أدوات الذكاء الاصطناعي والكورسات المجانية: مقالات وفيديوهات عملية بالعربي تاخدك من المعرفة للتطبيق.",
+  "email": "samehgalal101@gmail.com",
+  "facebook": "https://www.facebook.com/learnover",
+  "featured": "ai-pros-cons",
+  "gaId": "G-C5GEKN8XQP",
+  "heroText": "مقالات عملية في إنجليزي الشغل، تاريخ الحضارات، والذكاء الاصطناعي. كل مقال معاه فيديو على القناة.",
+  "heroTitle": "اتعلّم حاجة جديدة كل يوم، <em>بالعربي وببساطة</em>",
+  "keywords": "تعلم الإنجليزية, إنجليزي الشغل, تاريخ الحضارات, الذكاء الاصطناعي, كورسات مجانية, شهادات معتمدة, Learn Over",
+  "lang": "ar",
+  "lastmod": "2026-12-04",
+  "name": "Learn Over",
+  "tiktok": "https://www.tiktok.com/@learn.over",
+  "title": "Learn Over | إنجليزي الشغل والتاريخ والذكاء الاصطناعي",
+  "url": "https://learnover.com",
+  "youtube": "https://www.youtube.com/@Learnover"
+}
