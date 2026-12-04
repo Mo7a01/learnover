@@ -1,0 +1,45 @@
+---
+depth: 0
+pageType: home
+---
+{% extends "base.njk" %}
+{% block headExtra %}
+{% set siteLd = {"@context": "https://schema.org", "@type": "WebSite", "name": site.name, "url": site.url + "/", "inLanguage": "ar", "description": site.description} %}
+<script type="application/ld+json">
+{{ siteLd | json | safe }}
+</script>
+{% set crumbLd = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": site.url + "/"}]} %}
+<script type="application/ld+json">
+{{ crumbLd | json | safe }}
+</script>
+{% endblock %}
+{% block content %}
+{% from "promo.njk" import yt as promoYT, fb as promoFB, tk as promoTK %}
+{% from "macros.njk" import card %}
+{% set f = collections.articlesBySlug[site.featured] %}
+<main><section class="hero"><div class="wrap"><h1>{{ site.heroTitle | safe }}</h1><p>{{ site.heroText }}</p>
+</div></section>
+<div class="wrap feat"><a class="fcard" href="articles/{{ f.fileSlug }}.html"><div class="im"><img src="images/{{ (f.data.coverWebp or f.data.cover) | imgfile }}" srcset="images/{{ f.data.cover640 | imgfile }} 640w, images/{{ (f.data.coverWebp or f.data.cover) | imgfile }} 800w" sizes="(max-width:560px) 100vw, 560px" width="800" height="450" alt="غلاف مقال {{ f.data.title }}" fetchpriority="high"></div><div class="tx"><span class="chip">{{ cats[f.data.categories[0]] }} · مقال مميز</span><h2>{{ f.data.title }}</h2><p>{{ f.data.description }}</p><span class="btn">اقرأ المقال</span></div></a></div>
+<script>
+(function(){var FEATS=[
+{%- for a in collections.articles -%}
+{slug:"{{ a.fileSlug }}",h:"articles/{{ a.fileSlug }}.html",img:"images/{{ (a.data.coverWebp or a.data.cover) | imgfile }}",img640:{% if a.data.cover640 %}"images/{{ a.data.cover640 | imgfile }}"{% else %}null{% endif %},chip:"{{ cats[a.data.categories[0]] }} · مقال مميز",t:{{ a.data.title | json | safe }},x:{{ a.data.description | json | safe }}}{% if not loop.last %},{% endif %}
+{%- endfor -%}
+];var K='lo-feat-seen';var seen=[];try{seen=JSON.parse(localStorage.getItem(K)||'[]');if(!Array.isArray(seen))seen=[];}catch(e){seen=[];}
+var pool=FEATS.filter(function(f){return seen.indexOf(f.slug)<0;});if(!pool.length){pool=FEATS;seen=[];}
+var pick=pool[Math.floor(Math.random()*pool.length)];seen.push(pick.slug);try{localStorage.setItem(K,JSON.stringify(seen));}catch(e){}
+var card=document.querySelector('.fcard');if(!card||pick.slug==={{ site.featured | json | safe }})return;
+var img=card.querySelector('img'),chip=card.querySelector('.chip'),h2=card.querySelector('h2'),p=card.querySelector('p');
+card.href=pick.h;img.src=pick.img;img.alt='غلاف مقال '+pick.t;
+if(pick.img640){img.srcset=pick.img640+' 640w, '+pick.img+' 800w';}else{img.removeAttribute('srcset');}
+chip.textContent=pick.chip;h2.textContent=pick.t;p.textContent=pick.x;})();
+</script>
+{{ promoYT() }}
+<section class="sec wrap" id="categories">{% for cat in site.categories %}{% if cat.slug == "ai" %}{{ promoFB() }}{% endif %}<div id="cat-{{ cat.slug }}" style="margin-bottom:44px;border:1px solid #e5e7eb;border-radius:24px;padding:22px 22px 26px;background:#fff;box-shadow:0 10px 30px rgba(11,31,59,.06)"><h2 class="t" style="margin-bottom:18px"><a href="categories/{{ cat.slug }}.html">{{ cat.name }}</a></h2><div class="grid">{% for slug in cat.order | take(3) %}{% set a = collections.articlesBySlug[slug] %}{{ card(a, cat.slug, cat.name, "articles/" + a.fileSlug + ".html", "", false) }}{% endfor %}</div><a href="categories/{{ cat.slug }}.html" style="display:inline-block;margin-top:16px;font-weight:700;color:var(--skyd)">عرض كل مقالات التصنيف ←</a></div>{% endfor %}<a class="btn" href="articles.html" style="margin-top:26px">عرض كل المقالات ←</a></section>
+
+{{ promoTK() }}
+
+<div class="cta" id="channel"><div><h2>كل مقال ليه فيديو على القناة</h2><p>اشترك وتابع الجديد أول بأول.</p></div><a class="yt" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>اشترك في Learn Over</a></div>
+
+</main>
+{% endblock %}
