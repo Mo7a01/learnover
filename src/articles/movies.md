@@ -23,6 +23,7 @@ coverWebp: a10-movies.webp
 videoId: 9bb8QangGdA
 videoDate: '2026-12-04T19:00:00+02:00'
 prev: mesopotamia
+next: free-ai-tools
 faq:
 - q: أبدأ بإيه لو أنا مبتدئ خالص؟
   a: |-
