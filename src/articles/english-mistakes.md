@@ -119,5 +119,4 @@ faq:
 <div class="article-summary">
         <h2>الخلاصة</h2>
         <p>الخلاصة: أغلب أخطاء إنجليزي الشغل بتيجي من الترجمة الحرفية من العربي. اعرف الأخطاء التمانية، واحفظ الجمل الصحيحة زي ما أهل اللغة بيقولوها، واتكلم بثقة بدل ما تسكت خوفًا من الغلط.</p>
-        <a class="watch-link" href="https://www.youtube.com/watch?v=7soaHmOJyoY" target="_blank" rel="noopener">▶ شاهد الفيديو على القناة</a>
       </div>

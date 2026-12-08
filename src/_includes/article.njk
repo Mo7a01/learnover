@@ -58,7 +58,7 @@
 <p class="article-intro">{{ intro }}</p>
 {% endif %}
 {% if facade == "video" %}
-<div class="vid cover"><button class="facade" id="fc" aria-label="تشغيل الفيديو"><img src="../images/{{ thumb }}" alt="" width="480" height="270" fetchpriority="high"><i></i><span>شاهد الفيديو هنا</span></button></div>
+<div class="vid cover"><iframe src="https://www.youtube-nocookie.com/embed/{{ videoId }}" title="فيديو المقال" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 {% elif facade == "channel" %}
 <div class="vid cover"><a class="facade" href="https://www.youtube.com/@Learnover" target="_blank" rel="noopener" aria-label="شاهد الفيديو على القناة"><img src="../images/{{ thumb }}" alt="" width="480" height="270" fetchpriority="high"><i></i><span>شاهد الفيديو على القناة</span></a></div>
 {% elif facade == "enroll" %}
@@ -94,6 +94,4 @@
 </main>
 {% endblock %}
 {% block bodyExtra %}
-{% if videoId %}<script>document.getElementById('fc').onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/{{ videoId }}?autoplay=1';f.allow='autoplay;encrypted-media;picture-in-picture';f.allowFullscreen=true;f.title='فيديو المقال';this.replaceWith(f)}</script>
-{% endif %}
 {% endblock %}

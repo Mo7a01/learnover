@@ -121,5 +121,4 @@ faq:
 <div class="article-summary">
         <h2>الخلاصة</h2>
         <p>الخلاصة: المقابلة مش حظ — هي تحضير. حضّر إجابات الأسئلة اللي بتتكرر، وقدّم نفسك بنموذج مرتب في أقل من 30 ثانية، وتجنّب الأخطاء اللي بتضيّع المقابلة، وهتدخل وانت واثق.</p>
-        <a class="watch-link" href="https://www.youtube.com/watch?v=Rvl1GlwWsN0" target="_blank" rel="noopener">▶ شاهد الفيديو على القناة</a>
       </div>

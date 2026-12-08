@@ -86,5 +86,4 @@ faq:
 <div class="article-summary">
         <h2>الخلاصة</h2>
         <p>الخلاصة: «ببلاش بجد» موجود، بس ليه حدود — والحدود دي بتتغير كل شهر تقريبًا. وزّع الشغل: مسودة من ChatGPT، صياغة من Claude، مصادر من Perplexity، وتجميع من Gemini وNotebookLM. ولما توصل حدك في أداة، كمّل في التانية. ومتحطش أبدًا رقم بطاقة أو بيانات عميل في أي شات ذكاء اصطناعي.</p>
-        <a class="watch-link" href="https://www.youtube.com/watch?v=eIzyGb0LPSI" target="_blank" rel="noopener">▶ شاهد الفيديو على القناة</a>
       </div>
