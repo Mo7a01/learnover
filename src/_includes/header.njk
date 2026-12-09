@@ -1,6 +1,7 @@
 <header class="hd"><div class="wrap"><a class="brand" href="{{ brandHref }}"><img src="{{ assetPrefix }}logo.webp" alt="Learn Over" width="40" height="40"><span class="bt"><span>Learn Over</span><small>Knowledge Without Limits</small></span></a>
 <button class="burger" id="burger" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
 <nav class="nav" aria-label="التصنيفات">{% for c in site.categories %}<a href="{{ linkPrefix }}categories/{{ c.slug }}.html"{% if (cat and cat.slug == c.slug) or (categories and categories[0] == c.slug) %} class="on"{% endif %}>{{ c.name }}</a>{% endfor %}</nav>
-<a class="yt" href="{{ site.youtube }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>يوتيوب</a></div>
-<nav class="mnav" id="mnav" aria-label="التصنيفات">{% for c in site.categories %}<a href="{{ linkPrefix }}categories/{{ c.slug }}.html"{% if (cat and cat.slug == c.slug) or (categories and categories[0] == c.slug) %} class="on"{% endif %}>{{ c.name }}</a>{% endfor %}</nav>
+<a class="yt" href="{{ site.youtube }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>يوتيوب</a>
+<a class="app" href="https://app.learnover.com">مدرّب الإنجليزي</a></div>
+<nav class="mnav" id="mnav" aria-label="التصنيفات">{% for c in site.categories %}<a href="{{ linkPrefix }}categories/{{ c.slug }}.html"{% if (cat and cat.slug == c.slug) or (categories and categories[0] == c.slug) %} class="on"{% endif %}>{{ c.name }}</a>{% endfor %}<a href="https://app.learnover.com">مدرّب الإنجليزي</a></nav>
 <script>(function(){var h=document.querySelector('.hd'),b=document.getElementById('burger');if(!h||!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'إغلاق القائمة':'فتح القائمة');});})();</script></header>

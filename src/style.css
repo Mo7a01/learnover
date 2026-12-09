@@ -25,6 +25,7 @@ img{max-width:100%;height:auto;display:block}
 .hd.open .burger i:nth-child(3){transform:translateY(-7px) rotate(45deg)}
 .mnav{display:none}
 .yt{display:inline-flex;align-items:center;gap:7px;background:var(--coral);color:#fff;font-weight:700;padding:8px 16px;border-radius:99px;font-size:15px;white-space:nowrap}
+.app{display:inline-flex;align-items:center;gap:7px;background:var(--skyd);color:#fff;font-weight:700;padding:8px 16px;border-radius:99px;font-size:15px;white-space:nowrap}
 .yt svg{width:15px;height:15px;fill:#fff}
 .hero{background:linear-gradient(135deg,#0b1f3b 0%,#0e3a63 60%,#0c5a8f 100%);color:#fff;padding:56px 0 110px;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;inset-inline-start:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.35),transparent 70%)}
@@ -98,7 +99,7 @@ img{max-width:100%;height:auto;display:block}
 .rel{max-width:980px;margin:48px auto 0}
 .rel h2{font-size:24px;font-weight:900;color:var(--navy);margin-bottom:14px}
 .rel .grid{grid-template-columns:repeat(2,1fr)}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.fcard{grid-template-columns:1fr}.fcard .tx{padding:22px}.fcard h2{font-size:24px}.nav{display:none}.burger{display:inline-flex}.hd .wrap{gap:12px}.brand{order:2}.burger{order:1}.yt{order:3;margin-inline-start:auto}.hd.open .mnav{display:block}.mnav{padding:6px 20px 16px;background:#fff;border-top:1px solid var(--line)}.mnav a{display:block;text-align:center;padding:10px 16px;border:1px solid var(--line);border-radius:99px;font-weight:700;font-size:16px;color:var(--mut);background:#fff;margin-top:10px}.mnav a.on{background:var(--navy);color:#fff;border-color:var(--navy)}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.fcard{grid-template-columns:1fr}.fcard .tx{padding:22px}.fcard h2{font-size:24px}.nav{display:none}.burger{display:inline-flex}.hd .wrap{gap:12px}.brand{order:2}.burger{order:1}.yt{order:3;margin-inline-start:auto}.hd .app{display:none}.hd.open .mnav{display:block}.mnav{padding:6px 20px 16px;background:#fff;border-top:1px solid var(--line)}.mnav a{display:block;text-align:center;padding:10px 16px;border:1px solid var(--line);border-radius:99px;font-weight:700;font-size:16px;color:var(--mut);background:#fff;margin-top:10px}.mnav a.on{background:var(--navy);color:#fff;border-color:var(--navy)}}
 @media(max-width:560px){body{font-size:16px}.grid,.rel .grid{grid-template-columns:1fr}.hero{padding:34px 0 96px}.hero p{font-size:16px}.hd .wrap{height:58px}.brand{font-size:18px}.brand img{width:36px;height:36px}.sec{padding-top:40px}.cta{padding:24px}.body{font-size:17px}.body h2{font-size:23px}.hero h1{font-size:30px}}
 
 /* --- Added for kept v4 content structures: intro, summary, tip, warn --- */
