@@ -116,6 +116,8 @@ faq:
 
 <div class="tip"><b>التمرين الموسّع — صحّح الجمل دي بنفسك الأول، وبعدين قارن:</b> (1) I am agree with the plan. ← I agree with the plan. (2) She don't like coffee. ← She doesn't like coffee. (3) I need some informations. ← I need some information. (4) He is good in Excel. ← He is good at Excel. (5) I didn't went yesterday. ← I didn't go yesterday. (6) I am working here since 2021. ← I have been working here since 2021. بعد ما تصححهم، اكتب الصح في ورقة واقراه بصوت عالي 3 مرات، وفي أول اجتماع أو إيميل ليك، استخدم جملة واحدة صح منهم على الأقل بوعي — الاستخدام الحقيقي هو اللي بيحوّل المعلومة لعادة.</div>
 
+الأخطاء دي بتتصلح أسرع لما حد يسمعك وانت بتتكلم — مدرّسو <a href="/go/preply/?src=english-mistakes" target="_blank" rel="sponsored nofollow noopener">Preply</a> بيصححوا لحظيًا (لينك تابع).
+
 <div class="article-summary">
         <h2>الخلاصة</h2>
         <p>الخلاصة: أغلب أخطاء إنجليزي الشغل بتيجي من الترجمة الحرفية من العربي. اعرف الأخطاء التمانية، واحفظ الجمل الصحيحة زي ما أهل اللغة بيقولوها، واتكلم بثقة بدل ما تسكت خوفًا من الغلط.</p>
