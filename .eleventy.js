@@ -7,6 +7,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/logo.webp");
   eleventyConfig.addPassthroughCopy("src/study-timetable.pdf");
   eleventyConfig.addPassthroughCopy("src/robots.txt");
+  eleventyConfig.addPassthroughCopy("src/app-ads.txt");
   eleventyConfig.addPassthroughCopy("src/admin");
 
   // Repo-root extras that live outside the Eleventy input dir. These exist
