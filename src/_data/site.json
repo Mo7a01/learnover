@@ -13,17 +13,19 @@
       "slug": "work"
     },
     {
-      "description": "مقالات التقنية والمهارات من Learn Over: فوايد وأضرار الذكاء الاصطناعي، وأدوات تساعدك في الشغل، وبداية الفريلانس — 3 مقالات بالعربي.",
+      "description": "مقالات التقنية والمهارات من Learn Over: فوايد وأضرار الذكاء الاصطناعي، وأدوات تساعدك في الشغل، وبداية الفريلانس — 5 مقالات بالعربي.",
       "name": "التقنية والمهارات",
       "order": [
         "ai-pros-cons",
         "ai-tools",
-        "freelance"
+        "freelance",
+        "highest-paying-jobs-skills-2027",
+        "free-ai-tools"
       ],
       "slug": "tech"
     },
     {
-      "description": "مقالات الذكاء الاصطناعي من Learn Over: فوايده وأضراره، وأدواته في الشغل، وكورس Elements of AI، وبرامج الصور والشات بالعربي — 7 مقالات بالعربي.",
+      "description": "مقالات الذكاء الاصطناعي من Learn Over: فوايده وأضراره، وأدواته في الشغل، وكورس Elements of AI، وبرامج الصور والشات بالعربي — 8 مقالات بالعربي.",
       "name": "الذكاء الاصطناعي",
       "order": [
         "ai-pros-cons",
@@ -32,7 +34,8 @@
         "ai-images",
         "ai-chat-arabic",
         "ai-study-tools",
-        "ready-prompts"
+        "ready-prompts",
+        "free-ai-tools"
       ],
       "slug": "ai"
     },

@@ -1,11 +1,11 @@
 {% extends "base.njk" %}
 {% block headExtra %}
-{% set articleLd = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": description, "image": site.url + "/images/" + (cover | imgfile), "author": {"@type": "Organization", "name": "Learn Over", "url": site.url + "/"}, "publisher": {"@type": "Organization", "name": "Learn Over", "url": site.url + "/", "logo": {"@type": "ImageObject", "url": site.url + "/logo.png"} }, "datePublished": datePublished, "dateModified": datePublished, "mainEntityOfPage": {"@type": "WebPage", "@id": site.url + "/articles/" + page.fileSlug + ".html"}, "inLanguage": "ar"} %}
+{% set modified = seo.articleModified[page.fileSlug] or dateModified or datePublished %}{% set articleLd = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": description, "image": site.url + "/images/" + (cover | imgfile), "author": {"@type": "Organization", "name": "Learn Over", "url": site.url + "/"}, "publisher": {"@type": "Organization", "name": "Learn Over", "url": site.url + "/", "logo": {"@type": "ImageObject", "url": site.url + "/logo.png"} }, "datePublished": datePublished, "dateModified": modified, "mainEntityOfPage": {"@type": "WebPage", "@id": site.url + "/articles/" + page.fileSlug + ".html"}, "inLanguage": "ar"} %}
 <script type="application/ld+json">
 {{ articleLd | json2 | safe }}
 </script>
 {% if videoId %}
-{% set videoLd = {"@context": "https://schema.org", "@type": "VideoObject", "name": title, "description": description, "thumbnailUrl": site.url + "/images/" + (cover | imgfile), "uploadDate": videoDate, "embedUrl": "https://www.youtube-nocookie.com/embed/" + videoId, "contentUrl": "https://www.youtube.com/watch?v=" + videoId} %}
+{% set v = seo.videos[videoId] %}{% set videoLd = {"@context": "https://schema.org", "@type": "VideoObject", "name": (v.name if v else title), "description": description, "thumbnailUrl": "https://i.ytimg.com/vi/" + videoId + "/maxresdefault.jpg", "uploadDate": (v.uploadDate if v else videoDate), "duration": (v.duration if v else undefined), "embedUrl": "https://www.youtube-nocookie.com/embed/" + videoId, "contentUrl": "https://www.youtube.com/watch?v=" + videoId} %}
 <script type="application/ld+json">
 {{ videoLd | json2 | safe }}
 </script>

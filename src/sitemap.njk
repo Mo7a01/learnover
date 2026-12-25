@@ -5,26 +5,27 @@ permalink: sitemap.xml
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>{{ site.url }}/</loc>
-    <lastmod>{{ site.lastmod }}</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>{{ site.url }}/articles.html</loc>
-    <lastmod>{{ site.lastmod }}</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+{% set catLastmod = {"work": site.lastmod, "tech": "2026-12-25", "history": site.lastmod, "ai": "2026-12-25", "courses": site.lastmod} %}
 {% for slug in ["work", "tech", "history", "ai", "courses"] %}  <url>
     <loc>{{ site.url }}/categories/{{ slug }}.html</loc>
-    <lastmod>{{ site.lastmod }}</lastmod>
+    <lastmod>{{ catLastmod[slug] }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 {% endfor %}
 {% for a in collections.articles %}  <url>
     <loc>{{ site.url }}/articles/{{ a.fileSlug }}.html</loc>
-    <lastmod>{{ site.lastmod }}</lastmod>
+    <lastmod>{{ seo.articleModified[a.fileSlug] or a.data.dateModified or a.data.datePublished }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
